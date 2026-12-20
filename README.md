@@ -1,4 +1,4 @@
-![View Count](https://39.97.228.192:3000/c/myworldzycpc-github-profile.svg)
+![View Count](https://view.myworldzycpc.top/c/myworldzycpc-github-profile.svg)
 
 - 👋 Hi, I’m @myworldzycpc
 - 👀 I’m interested in Minecraft Python HTML JAVA C++...
